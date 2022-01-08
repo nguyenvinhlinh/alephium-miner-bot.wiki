@@ -32,4 +32,32 @@ Execute the following command
 asdf install erlang 22.3
 ```
 
+# Step 3: Install elixir with `ASDF`
+## a. Install `ASDF` plugin named `elixir`
+Execute the following command
+```sh
+asdf plugin-add elixir
+```
+## b. Install elixir 
+Execute the following command
+```sh
+asdf install elixir 1.12
+```
+
+# Step 4: Test
+Go to the `alephium-miner-bot` directory and execute the following command:
+```sh
+asdf reshim;
+asdf current;
+```
+And it should output something like this:
+```text
+$ asdf current
+elixir          1.12            /home/nguyenvinhlinh/Projects/alephium_miner_bot/.tool-versions
+erlang          22.3            /home/nguyenvinhlinh/Projects/alephium_miner_bot/.tool-versions
+```
+
+
+
+
 
