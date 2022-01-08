@@ -1,0 +1,23 @@
+# How to setup develope environment
+`alephium-miner-bot` is developed on Fedora with ASDF - language version control. I strongly recommend using [ASDF](https://github.com/asdf-vm/asdf) because it can save a tons of time. `alephium-miner-bot` requires the following dependencies:
+
+- Erlang: 22.3
+- Elixir: 1.12
+
+# Step 1: Install `ASDF`
+The full tutorial can be found [here](http://asdf-vm.com/guide/getting-started.html#_1-install-dependencies). Inside the `alephium-miner-bot`, it's a file named `.tool-version`. This file will be used as a reference for `asdf` choosing version of `erlang` and `elixir`.
+
+# Step 2: Install erlang with `ASDF`
+## a. Install erlang dependencies
+ I am using Fedora 34, this is what I execute before erlang installation.
+```sh
+sudo yum groupinstall -y 'Development Tools' 'C Development Tools and Libraries';
+sudo yum install -y autoconf;
+sudo yum install -y ncurses-devel;
+sudo yum install -y wxGTK3-devel wxBase3;
+sudo yum install -y openssl-devel;
+sudo yum install -y java-1.8.0-openjdk-devel;
+sudo yum install -y libiodbc unixODBC-devel.x86_64 erlang-odbc.x86_64;
+sudo yum install -y libxslt fop;
+```
+
