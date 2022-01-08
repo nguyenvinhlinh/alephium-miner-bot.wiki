@@ -8,7 +8,7 @@
 The full tutorial can be found [here](http://asdf-vm.com/guide/getting-started.html#_1-install-dependencies). Inside the `alephium-miner-bot`, it's a file named `.tool-version`. This file will be used as a reference for `asdf` choosing version of `erlang` and `elixir`.
 
 # Step 2: Install erlang with `ASDF`
-## a. Install erlang dependencies
+## a. Install erlang dependencies ([reference](https://github.com/asdf-vm/asdf-erlang#before-asdf-install))
  I am using Fedora 34, this is what I execute before erlang installation.
 ```sh
 sudo yum groupinstall -y 'Development Tools' 'C Development Tools and Libraries';
@@ -20,6 +20,19 @@ sudo yum install -y java-1.8.0-openjdk-devel;
 sudo yum install -y libiodbc unixODBC-devel.x86_64 erlang-odbc.x86_64;
 sudo yum install -y libxslt fop;
 ```
+
+For ubuntu, you need to execute this command:
+```sh
+apt-get -y install build-essential autoconf;
+apt-get -y install m4;
+apt-get -y install libncurses5-dev;
+apt-get -y install libwxgtk3.0-dev libgl1-mesa-dev libglu1-mesa-dev libpng-dev;
+apt-get -y install libssh-dev;
+apt-get -y install unixodbc-dev;
+apt-get install xsltproc fop;
+```
+
+
 ## b. Install `ASDF` plugin named `erlang`
 Execute the following command
 ```sh
@@ -58,6 +71,7 @@ erlang          22.3            /home/nguyenvinhlinh/Projects/alephium_miner_bot
 ```
 
 
-
+## References:
+- ASDF, asdf-erlang, [https://github.com/asdf-vm/asdf-erlang#before-asdf-install](https://github.com/asdf-vm/asdf-erlang#before-asdf-install)
 
 
