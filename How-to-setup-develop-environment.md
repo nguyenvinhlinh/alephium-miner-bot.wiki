@@ -1,4 +1,4 @@
-# How to setup develope environment
+# How to setup develop environment
 `alephium-miner-bot` is developed on Fedora with ASDF - language version control. I strongly recommend using [ASDF](https://github.com/asdf-vm/asdf) because it can save a tons of time. `alephium-miner-bot` requires the following dependencies:
 
 - Erlang: 22.3
