@@ -50,7 +50,7 @@ Go to the `alephium-miner-bot` directory and execute the following command:
 asdf reshim;
 asdf current;
 ```
-And it should output something like this:
+And it should output something like this, and you are 100% ready to dev or make a release yourself.
 ```text
 $ asdf current
 elixir          1.12            /home/nguyenvinhlinh/Projects/alephium_miner_bot/.tool-versions
