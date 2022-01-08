@@ -10,7 +10,8 @@ The `token` (example: `110201543:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw`) mentioned 
 
 Then, in telegram, you need to make a new group and add your bot to this group chat. This group chat's id refers to the parameter named `TELEGRAM_CHAT_ID`. 
 
-To extract the `chat-id`, you will need to do the following steps:
+To extract the `chat-id`, you will need to do the following steps: 
+(credit to: apadana, [stackoverflow](https://stackoverflow.com/a/38388851))
 - 1. In your new group, send a message with content `/my_id @my_alph_bot` 
 - 2. Invoke an api [POST]`https://api.telegram.org/bot{{bot_token}}/getUpdates`. In the response, looking for data trunk looks like the following trunk. Now, you have the `TELEGRAM_CHAT_ID`, for example `-123456678`
 ```json
@@ -26,3 +27,6 @@ To extract the `chat-id`, you will need to do the following steps:
 
 ## Solution 2: Use my bot named `@alephium_miner_bot`
 I will update this solution later on.
+
+## References
+- Telegram Bot - how to get a group chat id?, apadana 2016, https://stackoverflow.com/a/38388851
