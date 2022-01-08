@@ -20,4 +20,16 @@ sudo yum install -y java-1.8.0-openjdk-devel;
 sudo yum install -y libiodbc unixODBC-devel.x86_64 erlang-odbc.x86_64;
 sudo yum install -y libxslt fop;
 ```
+## b. Install `ASDF` plugin named `erlang`
+Execute the following command
+```sh
+asdf plugin-add erlang
+```
+
+## c. Install `erlang`
+Execute the following command
+```sh
+asdf install erlang 22.3
+```
+
 
